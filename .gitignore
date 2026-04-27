@@ -1,0 +1,23 @@
+# Django
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+venv/
+env/
+
+# Django migrations (optional if you want clean repo)
+*/migrations/__pycache__/
+
+# React
+node_modules/
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
